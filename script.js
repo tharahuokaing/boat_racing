@@ -24,7 +24,7 @@ const boats = [
     { km: "ទូកង សិត្បូសែនជ័យ : វត្តសិត្បូ", en: "Setbo Sen Chey : Wat Setbo" },
     { km: "ទូកង ព្រែកហូរមហាជ័យ : វត្តព្រែកហូរ", en: "Prek Ho Moha Chey : Wat Prek Ho" },
     { km: "ទូកង មហានិគ្រោធតេជោសែនជ័យ : វត្តមហានិគ្រោធ", en: "Moha Nikroth Techo Sen Chey : Wat Moha Nikroth" },
-    { km: "ទូកង ហួកាំង ថារ៉ា : (ភោជនីយដ្ឋាន ផ្កាយ ៥ ហួ កាំង សាខាអូរស្មាច់ ខេត្តឧត្តមានជ័យ)", en: "Huokaing Thara Racing Boat : (Hou Kaing 5-Star Restaurant, O'Smach Branch, Oddar Meanchey)" }
+    { km: "ទូកង ហួកាំង ថារ៉ា : (ភោជនីយដ្ឋាន ផ្កាយ ៥ ហួ កាំង សាខាអូរស្មាច់ ខេត្តឧត្តមានជ័យ)", en: "Huokaing Thara Racing Boat : (ហួ កាំង 5-Star Restaurant, O'Smach Branch, Oddar Meanchey)" }
 ];
 
 // ២. ទិន្នន័យគ្រឿងឧបកិច្ច ផែនការចាត់តាំង និងការប្រកួត (Logistics, Infrastructure & Race Rounds)
