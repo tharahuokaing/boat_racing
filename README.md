@@ -2,7 +2,7 @@
 # 🚣 ពិធីប្រណាំងអ៊ុំទូក | Traditional Khmer Boat Racing Ceremony
 
 បណ្ណាគារ និងម៉ូឌុលគ្រប់គ្រងកម្មវិធីប្រណាំងអ៊ុំទូកប្រពៃណីខ្មែរ សម្រាប់ពិធីសិរីមង្គលអាពាហ៍ពិពាហ៍របស់ **ហួ កាំង ថារ៉ា** និង **ខេន លីដា**។  
-Bilingual (Khmer & English) web page and logistics module for the **Traditional Khmer Boat Racing Ceremony** celebrating the auspicious wedding of **Huokaing Thara** and **Khen Lida**.
+Bilingual (Khmer & English) web page and logistics module for the **Traditional Khmer Boat Racing Ceremony** celebrating the auspicious wedding of **Huokaing Thara** and **Khen Lyda**.
 
 ## ✨ Features & Highlights | មុខងារ និងចំណុចសំខាន់ៗ
 
@@ -36,6 +36,6 @@ Select your branch (e.g., main) and root folder (/ (root)), then save to publish
 🙏 Respect & Copyright | ក្តីគោរព និងរក្សាសិទ្ធិ
 ដោយក្តីគោរព និងរាប់អានពី ហួ កាំង ថារ៉ា និង ខេន លីដា
 
-With highest respect and warm regards from Huokaing Thara & Khen Lida
+With highest respect and warm regards from Huokaing Thara & Khen Lyda
 
 © ២០២៦ សិរីមង្គលអាពាហ៍ពិពាហ៍ | © 2026 Auspicious Wedding Ceremony
